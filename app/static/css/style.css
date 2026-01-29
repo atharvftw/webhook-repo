@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+}
+
+.event-card {
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+.event-card:last-child {
+    border-bottom: none;
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.event-message {
+    font-size: 1.1em;
+    color: #444;
+    font-family: 'Courier New', Courier, monospace;
+    /* Monospace for log-feel */
+}
+
+.tag {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.tag.PUSH {
+    background-color: #e1effe;
+    color: #1e429f;
+}
+
+.tag.PULL_REQUEST {
+    background-color: #fce96a;
+    color: #723b13;
+}
+
+.tag.MERGE {
+    background-color: #def7ec;
+    color: #03543f;
+}
+
+.timestamp {
+    color: #888;
+    font-size: 0.9em;
+}
+
+#status-bar {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
